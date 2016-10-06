@@ -9,7 +9,7 @@ The non-default parameters in Weka are: Vote (-R PROD) , IBk (-K 100)
 # Selected attributes
 * latitude
 * longitude
-* appearedMinute (Discretized into for bins)
+* appearedMinute (Discretized into 4 bins)
 * closeToWater
 * urban
 * midurban
